@@ -1,0 +1,122 @@
+[
+  {
+    "name": "_tea_web_id",
+    "value": "7613682232057857572",
+    "domain": "jimeng.jianying.com",
+    "path": "/",
+    "expires": 1772784950.385057,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ttwid",
+    "value": "1|RcG8ij3twlNbrWWhkXc5aOn96KLbjkevkzO08BR7Hbc|1772698550|051ba4cd38c31407e24ca64630a56ce196cb21e6e6461b8be2a26a0b3f320450",
+    "domain": ".jianying.com",
+    "path": "/",
+    "expires": 1804234550.384655,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "x-web-secsdk-uid",
+    "value": "a1d7bcbc-9638-4550-bdf7-c774f10c93a1",
+    "domain": "jimeng.jianying.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_isHitHomeHeaderRefreshExperiment",
+    "value": "1",
+    "domain": "jimeng.jianying.com",
+    "path": "/",
+    "expires": 1773303351,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Strict"
+  },
+  {
+    "name": "_uetsid",
+    "value": "8617c780186b11f18880c1409d23b341",
+    "domain": ".jianying.com",
+    "path": "/",
+    "expires": 1772784951,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_uetvid",
+    "value": "8617b990186b11f191cdbd876cbe5b04",
+    "domain": ".jianying.com",
+    "path": "/",
+    "expires": 1806394551,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "s_v_web_id",
+    "value": "verify_mmd6y5f7_SEqla1aw_hsTm_4ZhB_8smy_pgcHB7QrUaud",
+    "domain": "jimeng.jianying.com",
+    "path": "/",
+    "expires": 1777882552,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "DREAMINA_THEME",
+    "value": "light",
+    "domain": "jimeng.jianying.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "uifid_temp",
+    "value": "c75e8100fe6bc07cebd78c6dd38d4c5b7d39ec750553a040b16f4c86e901614227188647e9efb7f3e328540a48824204f64f35a6a65adf218a1e40aa1b7f59a69c798e9d7129a831c79281f1149191be",
+    "domain": "jimeng.jianying.com",
+    "path": "/",
+    "expires": 1807258558.931757,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "COOKIE_CONSENT_PROMPT_CONFIG",
+    "value": "{%22status%22:1%2C%22settings%22:{%22firstPartyAnalytics%22:true%2C%22GoogleAnalytics%22:true}%2C%22updatedTime%22:1772698564461}",
+    "domain": "jimeng.jianying.com",
+    "path": "/",
+    "expires": 1806826564,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "fpk1",
+    "value": "ff88d9df1ac51370cfbc71ce576511e47db748d2fc58a67269722c0abf29326fafc4783943018a56c5e75912f08c5e86",
+    "domain": "jimeng.jianying.com",
+    "path": "/",
+    "expires": 1804234577.686102,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "uifid",
+    "value": "c75e8100fe6bc07cebd78c6dd38d4c5b7d39ec750553a040b16f4c86e9016142be39b44ceb0170a7aac9983d1afe950bbefa5d8bcdf8a4820a76e76f849aa415ad2af216d0700f95c96b6ef00359849a4a7f1cb0c1da2c51cd50aff999a70a3d32fe16e9edb5d6fdd510a4344d049b6b858730c919b76e6968fd90bee929c068d7b08a06f7fba2a2c5e02fc15e270389c87738ff71d75fe6c03f54ec799444de5edce6ab6d27ea72b019324bbcc24ae0",
+    "domain": "jimeng.jianying.com",
+    "path": "/",
+    "expires": 1807258577.942871,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  }
+]
